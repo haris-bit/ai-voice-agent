@@ -1,2 +1,0 @@
-whisper-bin-x64/Release/models/*.bin filter=lfs diff=lfs merge=lfs -text
-whisper-bin-x64/**/*.dll filter=lfs diff=lfs merge=lfs -text
