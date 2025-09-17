@@ -132,12 +132,12 @@ ehthumbs.db
 Thumbs.db
 
 # Whisper binary files and models
-whisper-bin-x64/
+# whisper-bin-x64/  # Temporarily commented out for LFS setup
 whisper-bin-x64.zip
-*.bin
+# *.bin  # Temporarily commented out for LFS setup
 *.ggml
-*.dll
-*.exe
+# *.dll  # Temporarily commented out for LFS setup
+# *.exe  # Temporarily commented out for LFS setup
 
 # Audio files (optional - uncomment if you don't want to track audio files)
 # *.wav
